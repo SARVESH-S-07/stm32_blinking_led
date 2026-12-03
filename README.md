@@ -167,6 +167,9 @@ void assert_failed(uint8_t *file, uint32_t line)
 ## Circuit Diagram
 <img width="1920" height="1080" alt="Screenshot (69)" src="https://github.com/user-attachments/assets/7b5a2803-6433-48c0-8cb2-52444738bdaf" />
 
+## output
+<img width="420" height="761" alt="image" src="https://github.com/user-attachments/assets/337921f0-ed75-4e33-8997-3fd604484198" />
+
 
 
 ## Result
